@@ -993,3 +993,88 @@ using namespace std;
 
 
 
+// int main(){
+//     int num =123;
+//     int rev=0;
+
+//     while(num>0){
+//         int tamp=num%10;
+//         rev= rev*10+tamp;
+//         num=num/10;
+
+//     }
+//     cout<<rev;
+
+
+// }
+
+
+// int main(){
+//     int num=1234;
+//     int tamp=num;
+
+//     int rev=0;
+
+//     while(tamp>0){
+//         rev =rev*10+(tamp%10);
+//         tamp=tamp/10;
+
+//     }
+// if (rev==num){
+//     cout<<"palindrom number.";
+
+// }
+// else{
+//     cout<<"Not a palindrom.";
+// }
+// }
+
+// int main(){
+//     int num=49;
+//      bool isPrime=true;
+
+//      if(num<2){
+//         isPrime=false;
+//      }
+//      else{
+//         for(int i=2; i*i<=num; i++){
+//             if(num%i==0){
+//                 isPrime=false;
+//                 break;
+//             }
+//         }
+//      }
+
+//      if(isPrime==true){
+//         cout<<"number is Prime.";
+//      }
+//      else{
+//         cout<<"number is not Prime.";
+//      }
+// }
+
+
+// int main(){
+//     int n;
+//     cout<<"enter Number:- ";
+//     cin>>n;
+
+//     for(int i=2; i<=n; i++){
+//         bool isPrime=true;
+//         for(int j=2; j*j<=i; j++){
+//             if(i%j==0){
+//                 isPrime=false;
+//                 break;
+//             }
+//         }
+
+//         if(isPrime==true){
+
+
+//             cout<<i<<" ";
+//         }
+// }  
+// return 0; 
+
+
+// }

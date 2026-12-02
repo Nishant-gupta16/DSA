@@ -63,3 +63,73 @@ using namespace std;
 //     Student S1("Nishant","English",80);
 //     S1.getData();
 // }
+
+
+//     class Teacher{
+//         private:
+//         double salary;
+
+//         public: 
+//         string name;
+//         string dept;
+
+//         Teacher(string n, string d, double s){
+//             name=n;
+//             dept=d;
+//             salary=s;
+//         }
+
+//         double getSalary(){
+//             return salary;
+//         }
+//     };
+
+// int main(){
+
+//     Teacher t1("Nishant","Eng",25000);
+
+//     cout<<t1.name<<endl;
+//     cout<<t1.getSalary();
+
+// }
+
+
+
+//     class Teacher{
+//         private:
+//         double salary;
+
+//         public: 
+//         string name;
+//         string dept;
+
+//         Teacher(string n, string d, double s){
+//             name=n;
+//             dept=d;
+//             salary=s;
+//         }
+
+//         // Teacher(Teacher &obj){
+//         //     cout<<"hii";
+//         //     name=obj.name;
+//         //     dept=obj.dept;
+//         //     salary=obj.salary;
+//         // }
+//         ~Teacher(){
+//             cout<<"Hii i am Distructor.";
+//         }
+
+//         double getSalary(){
+//             return salary;
+//         }
+//     };
+
+// int main(){
+
+//     // Teacher t1("Nishant","Eng",25000);
+//     // cout<<t1.name<<endl;
+//     // cout<<t1.getSalary();
+
+//     Teacher t2("nishant","eng",20000);
+//     cout<<t2.name<<endl;
+// }

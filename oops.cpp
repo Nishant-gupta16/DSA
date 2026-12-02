@@ -133,3 +133,34 @@ using namespace std;
 //     Teacher t2("nishant","eng",20000);
 //     cout<<t2.name<<endl;
 // }
+
+
+// class Person{
+//     public:
+//     string name;
+// };
+
+// class Student{
+//     public:
+//     int rollNo;
+// };
+
+// class Teacher:  public Student ,public Person{
+//     public:
+//     void getData(){
+//         cout<<name<<endl;
+//         cout<<rollNo<<endl;
+
+//     }
+// };
+
+// int main(){
+//   Teacher t1;
+
+//     t1.name = "Nishant";
+//     t1.rollNo = 23;
+
+//     t1.getData();
+
+//     return 0;
+// }

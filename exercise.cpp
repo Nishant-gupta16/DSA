@@ -1356,17 +1356,178 @@ using namespace std;
 
 // }
 
+// int main(){
+//     int n=5;
+//     for(int i=1; i<=n; i++){
+//         for(int j=1; j<=n; j++){
+//             if(i==1||i==n||j==1||j==n){
+//                 cout<<"* ";
+//             }
+//             else{
+//                 cout<<"  ";
+//             }
+//         }
+//         cout<<endl;
+//     }
+// }
+
+
+
+// --------------------------------------------------------------------------------------------------
+
+
+// Prime------------->
+
+// int main(){
+//     int n=1;
+
+//     bool isPrime=true;
+
+//     if(n<=1){
+//         isPrime=false;
+//     }
+//     else{
+
+//         for(int i=2; i*i<=n; i++){
+//             if(n%i==0){
+//                 isPrime =false;
+
+//                 break;
+//             }
+            
+//         }
+
+//     }
+
+// if(isPrime==true){
+//     cout<<n<<" is Prime.";
+// }
+// else{
+//     cout<<n<<" is not Prime.";
+// }
+
+// }
+
+
+// Palindorem------------>
+
+// int main(){
+//     int num=232;
+//     int org=num;
+//     int rev=0;
+
+
+//     while(num>0){
+//         int tamp=num%10;
+//         rev=rev*10+tamp;
+//         num=num/10;
+//     }
+
+//     if(rev==org){
+//         cout<<"Number is palindrom.";
+//     }
+//     else{
+//         cout<<"Number is not palindrom.";
+//     }
+
+//     return 0;
+// }
+
+// Fibonacci---------------->
+
+// int main(){
+//     int n=7;
+//     int a=0;
+//     int b=1;
+//     for(int i=0; i<n; i++){
+//         cout<<a<<" ";
+//         int c=a+b;
+//         a=b;
+//         b=c;
+//     }
+// }
+
+// factorial--------->
+
+// int main(){
+//   int n=5;
+//   int fact=1;
+
+//   for(int i=1; i<=n; i++){
+//     fact=fact*i;
+//   }
+//   cout<<fact;
+// }
+
+    // Reverse number--------------->
+
+// int main(){
+//     int num=123;
+//     int rev=0;
+
+//     while(num>0){
+//         int tamp =num%10;
+//         rev= rev*10+tamp;
+//         num=num/10;
+//     }
+//     cout<<rev;
+// }
+
+
+// int main(){
+//   vector<int> arr={2,3,4,5,6,7};
+//   int a=0; int b=arr.size()-1;
+
+//   while(a<b){
+//     swap(arr[a],arr[b]);
+//     a++;
+//     b--;
+
+//   }
+//   for(int i: arr){
+//     cout<<i<<" ";
+//   }
+
+// }
+
+
+// int main(){
+//     int num=15;
+//     int org=num;
+//     int sum=0;
+//     while(num!=0){
+//         int tamp=num%10;
+//         sum=sum+tamp*tamp*tamp;
+//         num/=10;
+//     }
+
+//     if(sum==org){
+//         cout<<"Number is armstrog  ";
+//     }
+//     else{
+//         cout<<"Number is not armstrog.";
+//     }
+// }
+
+
 int main(){
-    int n=5;
-    for(int i=1; i<=n; i++){
-        for(int j=1; j<=n; j++){
-            if(i==1||i==n||j==1||j==n){
-                cout<<"* ";
-            }
-            else{
-                cout<<"  ";
-            }
-        }
-        cout<<endl;
+    int num=153;
+    int org =num;
+
+    int sum=0;
+
+    while(num>0){
+      int tamp = num%10;
+
+      sum=sum+tamp*tamp*tamp;
+      num/=10;
+
+
+    }
+    if(sum==org){
+        cout<<"num is armstrong.";
+    }
+    else{
+        cout<<"Num is not armstrong.";
     }
 }

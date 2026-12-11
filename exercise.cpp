@@ -1510,24 +1510,45 @@ using namespace std;
 // }
 
 
-int main(){
-    int num=153;
-    int org =num;
+// int main(){
+//     int num=153;
+//     int org =num;
 
+//     int sum=0;
+
+//     while(num>0){
+//       int tamp = num%10;
+
+//       sum=sum+tamp*tamp*tamp;
+//       num/=10;
+
+
+//     }
+//     if(sum==org){
+//         cout<<"num is armstrong.";
+//     }
+//     else{
+//         cout<<"Num is not armstrong.";
+//     }
+// }
+
+
+int main(){
+    int num=152;
+    int org=num;
+    
     int sum=0;
 
     while(num>0){
-      int tamp = num%10;
-
-      sum=sum+tamp*tamp*tamp;
-      num/=10;
-
-
+        int tamp=num%10;
+        sum=sum+tamp*tamp*tamp;
+        num/=10;
     }
-    if(sum==org){
-        cout<<"num is armstrong.";
-    }
-    else{
-        cout<<"Num is not armstrong.";
-    }
+
+if(org==sum){
+    cout<<"Num is armstrong.";
+}
+else{
+    cout<<"Num is not armstrong.";
+}
 }

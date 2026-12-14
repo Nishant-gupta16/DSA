@@ -1641,3 +1641,83 @@ using namespace std;
 //         }
 //     }
 // }
+
+// int main(){
+//     int num=153;
+//     int org=num;
+
+//     int sum=0;
+
+//     while(num>0){
+//         int tamp=num%10;
+
+//         sum=sum+tamp*tamp*tamp;
+//         num/=10;
+//     }
+
+//     if(sum==org){
+//         cout<<"Number is armstrong.";
+//     }
+//     else{
+//         cout<<"Number is not armstrong.";
+//     }
+// }
+
+// int main(){
+//     int num=5;
+//     int sum=0;
+
+
+//     for(int i=1; i<=num; i++){
+//         sum =sum+i;
+//     }
+//     cout<<sum;
+// }
+
+// int main(){
+//     int n;
+//     int count=0;
+//     cout<<"enter number:- ";
+//     cin>>n;
+    
+
+//     while(n>0){
+//         n/=10;
+//         count++; 
+//     }
+//     cout<<count;
+// }
+
+// int main(){
+//     int n=10;
+
+//     for(int i=0; i<n; i++){
+//         for(int j=0; j<i; j++){
+//             cout<<" ";
+//         }
+//         for(int j=0; j<n-i; j++){
+//             cout<<"*";
+//         }
+//         for(int j=1; j<n-i; j++){
+//             cout<<"*";
+//         }
+//         cout<<endl;
+//     }
+// }
+
+int main(){
+    int n=10;
+
+    for(int i=0; i<n; i++){
+        for(int j=0; j<n-i; j++){
+            cout<<" ";
+        }
+        for(int j=0; j<i; j++){
+            cout<<"*";
+        }
+        for(int j=0; j<=i; j++){
+            cout<<"*";
+        }
+        cout<<endl;
+    }
+}

@@ -1533,22 +1533,111 @@ using namespace std;
 // }
 
 
-int main(){
-    int num=152;
-    int org=num;
+// int main(){
+//     int num=152;
+//     int org=num;
     
-    int sum=0;
+//     int sum=0;
 
-    while(num>0){
-        int tamp=num%10;
-        sum=sum+tamp*tamp*tamp;
-        num/=10;
-    }
+//     while(num>0){
+//         int tamp=num%10;
+//         sum=sum+tamp*tamp*tamp;
+//         num/=10;
+//     }
 
-if(org==sum){
-    cout<<"Num is armstrong.";
-}
-else{
-    cout<<"Num is not armstrong.";
-}
-}
+// if(org==sum){
+//     cout<<"Num is armstrong.";
+// }
+// else{
+//     cout<<"Num is not armstrong.";
+// }
+// }
+
+
+// int main(){
+//     int n=5;
+//     int a=1;
+
+//     for(int i=1; i<=n; i++){
+//         a=a*i;
+//     }
+//     cout<<a;
+// }
+
+
+// int main(){
+//     int num=121;
+//     int org=num;
+
+//     int rev=0;
+
+//     while(num>0){
+//         int tamp=num%10;
+//         rev=rev*10+tamp;
+//         num/=10;
+//     }
+//     // cout<<rev;
+//     if(org==rev){
+//         cout<<"Number is palindrom.";
+//     }
+//     else{
+//         cout<<"Number is not palindrom";
+//     }
+// }
+
+// int main(){
+//     int num=7;
+//     bool isPrime=true;
+
+//     for(int i=2; i*i<=num; i++){
+//         if(num%i==0){
+//             isPrime=false;
+//         }
+//     }
+
+//     if(isPrime==true){
+//         cout<<"num is prime";
+//     }
+//     else{
+//         cout<<"Num is not prime.";
+//     }
+// }
+
+// int main(){
+//     int num=10;
+//     int a=0; int b=1;
+//     for(int i=1; i<=num; i++){
+
+//         cout<<a<<" ";
+
+//         int c=a+b;
+//         a=b;
+//         b=c;
+
+//     }
+// }
+
+
+// int main(){
+//     int n;
+
+//     cout<<"Inter Number:- ";
+//     cin>>n;
+
+
+//     for(int num=2; num<=n; num++){
+
+//         bool isPrime=true;
+
+//         for(int i=2; i*i<=num; i++){
+//             if(num%i==0){
+//                 isPrime=false;
+//                 break;
+//             }
+//         }
+
+//         if(isPrime==true){
+//             cout<<num<<" ";
+//         }
+//     }
+// }
